@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC | Innovation Numérique</title>
+    <link rel="icon" href="jtech1.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&family=Syncopate:wght@700&display=swap">
+    <link rel="stylesheet" href="JOHAN.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollBar"></div>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="logo">JC</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <div class="cursor-outline"></div>
+    <div class="scan-line"></div>
+
+    <nav class="glass-nav" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Menu">
+            <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <span class="menu-text">MENU</span>
+        </button>
+        <div class="logo">JC</div>
+        <div class="nav-container">
+            <button id="themeToggle" class="small-btn" aria-label="Basculer thème clair/sombre">🌗</button>
+            <button id="gameModeToggle" class="small-btn" aria-label="Activer mode jeu">🎮</button>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active">Accueil</a></li>
+                <li><a href="#bio" class="nav-item">Bio</a></li>
+                <li><a href="#competence" class="nav-item">Compétences</a></li>
+                <li><a href="#services" class="nav-item">Services</a></li>
+                <li><a href="#creations" class="nav-item">Créations</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="active section-view">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide slide-1"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Crect fill='%2300CCFF' width='800' height='600' opacity='0.1'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%2300CCFF' font-size='48'%3EImage 1%3C/text%3E%3C/svg%3E" alt="Slide 1"></div>
+                <div class="slide slide-2"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Crect fill='%230055FF' width='800' height='600' opacity='0.1'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%230055FF' font-size='48'%3EImage 2%3C/text%3E%3C/svg%3E" alt="Slide 2"></div>
+                <div class="slide slide-3"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Crect fill='%23FF6B00' width='800' height='600' opacity='0.1'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23FF6B00' font-size='48'%3EImage 3%3C/text%3E%3C/svg%3E" alt="Slide 3"></div>
+                <div class="slide slide-4"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Crect fill='%2300FF88' width='800' height='600' opacity='0.1'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%2300FF88' font-size='48'%3EImage 4%3C/text%3E%3C/svg%3E" alt="Slide 4"></div>
+            </div>
+            <button class="slider-btn slider-prev" aria-label="Slide précédent">‹</button>
+            <button class="slider-btn slider-next" aria-label="Slide suivant">›</button>
+            <div class="slider-dots"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-left">
+                <h1 class="hero-title reveal">L'architecte numérique<br> à vos côtés</h1>
+                
+                <div class="hero-features reveal">
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>Accompagne votre projet avant, pendant et après le développement.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>Propose des solutions durables et évolutives.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <p>A une vision stratégique et pérenne.</p>
+                    </div>
+                </div>
+
+                <div class="hero-btns reveal">
+                    <a href="#contact" class="btn-main btn-orange">Discuter de votre projet</a>
+                    <a href="#creations" class="btn-main btn-outline">Voir mes réalisations</a>
+                </div>
+            </div>
+
+            <div class="hero-right reveal">
+                <svg class="hero-illustration" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Icônes tech -->
+                    <circle cx="350" cy="80" r="25" fill="none" stroke="#00FF88" stroke-width="2"/>
+                    <text x="345" y="90" font-size="30" fill="#00FF88">◆</text>
+                    
+                    <circle cx="320" cy="320" r="30" fill="none" stroke="#00CCFF" stroke-width="2"/>
+                    <text x="310" y="335" font-size="35" fill="#00CCFF">⚛</text>
+                    
+                    <circle cx="380" cy="300" r="20" fill="none" stroke="#FF6B00" stroke-width="2"/>
+                    <text x="375" y="308" font-size="25" fill="#FF6B00">◇</text>
+                    
+                    <!-- Formes géométriques de fond -->
+                    <path d="M 50 100 L 150 50 L 200 150 Z" fill="rgba(0, 204, 255, 0.1)" stroke="#00CCFF" stroke-width="1"/>
+                    <path d="M 250 180 L 350 150 L 380 250 Z" fill="rgba(0, 255, 136, 0.1)" stroke="#00FF88" stroke-width="1"/>
+                    
+                    <!-- Représentation abstraite des personnes et écran -->
+                    <rect x="80" y="150" width="200" height="150" rx="10" fill="rgba(0, 85, 255, 0.15)" stroke="#0055FF" stroke-width="2"/>
+                    <circle cx="120" cy="180" r="15" fill="#0055FF" opacity="0.3"/>
+                    <circle cx="240" cy="180" r="15" fill="#0055FF" opacity="0.3"/>
+                    <path d="M 100 210 Q 180 240 260 210" stroke="#0055FF" stroke-width="2" fill="none" opacity="0.5"/>
+                    
+                    <!-- Graphique -->
+                    <g opacity="0.4">
+                        <rect x="150" y="220" width="15" height="40" fill="#FF6B00"/>
+                        <rect x="170" y="200" width="15" height="60" fill="#FF9500"/>
+                        <rect x="190" y="180" width="15" height="80" fill="#FFB84D"/>
+                        <path d="M 157.5 220 L 177.5 200 L 197.5 180" stroke="#00CCFF" stroke-width="2" fill="none"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section-view">
+        <div class="about-container">
+            <div class="about-text reveal">
+                <div class="hero-badge about-badge">Expertise & Vision</div>
+                <h2 class="section-title">JC | L'ingénierie logicielle au service de votre croissance</h2>
+                <p>
+                    Dans un écosystème digital ultra-compétitif, JC propulse votre entreprise grâce à des solutions technologiques de pointe. Nous ne nous contentons pas de coder : nous concevons des outils performants, sécurisés et évolutifs qui répondent à vos enjeux stratégiques.
+                </p>
+                <p>
+                    <strong>Nos expertises clés :</strong>
+                </p>
+                <ul class="about-list">
+                    <li class="about-list-item"><strong class="about-strong">Web & Mobile :</strong> Développement d'interfaces modernes et d'applications haute performance.</li>
+                    <li class="about-list-item"><strong class="about-strong">Software Design :</strong> Programmation de logiciels sur mesure pour automatiser vos processus.</li>
+                    <li class="about-list-item"><strong class="about-strong">Audit & Maintenance :</strong> Optimisation technique pour garantir la pérennité de vos systèmes.</li>
+                </ul>
+                <p>
+                    JC : Transformer vos idées en architecture digitale.
+                </p>
+            </div>
+
+            <div class="about-stats reveal">
+                <div class="about-image-container">
+                    <div class="about-image-placeholder">Visuel pro</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bio" class="section-view">
+        <div class="bio-wrapper">
+            <div class="bio-card reveal" id="bioCard" aria-label="Bio interactive">
+                <div class="bio-avatar" id="bioAvatar" role="img" aria-label="Avatar de Cédric Johan"></div>
+                <div class="bio-details">
+                    <h2 class="section-title">Cédric Johan</h2>
+                    <p>Ingénieur Full Stack, designer d'expériences utilisateurs, créateur d'effets visuels acidulés et performant. Mobile-first, accessibilité et code énergéthique sont au cœur de ma méthode.</p>
+                    <ul>
+                        <li>3D parallax au hover/scroll</li>
+                        <li>Menu burger mobile accessible</li>
+                        <li>animation Liquid Glass automatique</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="section-view">
+        <div class="timeline-container reveal">
+            <h2 class="section-title">Timeline de Carrière</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-year">2019</span>
+                    <div>
+                        <h3>Développeur Web Junior</h3>
+                        <p>Lancement d'une agence freelance et premiers clients e-commerce.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-year">2021</span>
+                    <div>
+                        <h3>Lead Front-End</h3>
+                        <p>Création de sites à haute performance et mobile first pour clients internationaux.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-year">2023</span>
+                    <div>
+                        <h3>Architecte Digital</h3>
+                        <p>Structuration de produits digitaux robustes et maîtrise de l’UX/CX.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competence" class="section-view">
+        <div class="hero-badge reveal">Expertise Sélectionnée</div>
+        <h2 class="section-title reveal">TECH <span>STACK</span></h2>
+        <div class="competences-grid">
+            <div class="stat-card reveal">
+                <div class="stat-info">
+                    <span class="stat-label">Développement Front-End</span>
+                    <span class="stat-percent">85%</span>
+                </div>
+                <div class="stat-bar"><div class="bar-fill" data-width="85%"></div></div>
+            </div>
+            <div class="stat-card reveal">
+                <div class="stat-info">
+                    <span class="stat-label">JS, C++, C</span>
+                    <span class="stat-percent">95%</span>
+                </div>
+                <div class="stat-bar"><div class="bar-fill" data-width="95%"></div></div>
+            </div>
+            <div class="stat-card reveal">
+                <div class="stat-info">
+                    <span class="stat-label">HTML5 / CSS3</span>
+                    <span class="stat-percent">90%</span>
+                </div>
+                <div class="stat-bar"><div class="bar-fill" data-width="90%"></div></div>
+            </div>
+            <div class="stat-card reveal">
+                <div class="stat-info">
+                    <span class="stat-label">Flexbox / Grid Layout</span>
+                    <span class="stat-percent">85%</span>
+                </div>
+                <div class="stat-bar"><div class="bar-fill" data-width="85%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-view">
+        <div class="hero-badge reveal">Solutions Sur-Mesure</div>
+        <h2 class="section-title reveal">NOS <span>SERVICES</span></h2>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div>
+                <h3>Développement Web</h3>
+                <p>Création de sites vitrines et portfolios haute performance.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.69 6.47c.78-1.23 1.95-2.1 3.31-2.39A7.5 7.5 0 0 1 19.66 8.5M3 13.5c0 4.971 4.03 9 9 9s9-4.029 9-9M9 5l4-3 4 3M20 9l3 4-3 4"></path></svg></div>
+                <h3>Design & UX</h3>
+                <p>Interfaces modernes et expériences utilisateur exceptionnelles.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 18v5M12 3v5m5-2l-3.5 3.5M6.5 6.5L3 10M14 4.5c0 1.933 1.067 3.617 2.656 4.531.906.52 1.344 1.614 1.344 2.969 0 .82-.325 1.563-.845 2.109M10 4.5c0 1.933-1.067 3.617-2.656 4.531-.906.52-1.344 1.614-1.344 2.969 0 .82.325 1.563.845 2.109"></path></svg></div>
+                <h3>Optimisation</h3>
+                <p>Performance, SEO et conversion maximales pour vos projets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="creations" class="section-view">
+        <div class="hero-badge reveal">Portfolio Visual Content</div>
+        <h2 class="section-title reveal">SELECTED <span>WORKS</span></h2>
+        <div class="project-filters reveal">
+            <button data-filter="all" class="filter-btn active">Toutes</button>
+            <button data-filter="web" class="filter-btn">Web</button>
+            <button data-filter="mobile" class="filter-btn">Mobile</button>
+            <button data-filter="design" class="filter-btn">Design</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- LIVE PREVIEW SECTION -->
+    <section id="live-preview" class="section-view">
+        <div class="hero-badge reveal">✨ Mode Premium</div>
+        <h2 class="section-title reveal">LIVE <span>PREVIEW</span></h2>
+        <div class="live-preview-container reveal">
+            <div class="preview-showcase">
+                <div class="showcase-item active" data-tech="React">
+                    <div class="tech-icon">⚛️</div>
+                    <h3>React Mastery</h3>
+                    <p>Composants ultramodernes</p>
+                    <div class="glowing-orb"></div>
+                </div>
+                <div class="showcase-item" data-tech="Vue">
+                    <div class="tech-icon">💚</div>
+                    <h3>Vue Excellence</h3>
+                    <p>Performance Max</p>
+                    <div class="glowing-orb"></div>
+                </div>
+                <div class="showcase-item" data-tech="TypeScript">
+                    <div class="tech-icon">🔷</div>
+                    <h3>TypeScript Pro</h3>
+                    <p>Type Safe Code</p>
+                    <div class="glowing-orb"></div>
+                </div>
+                <div class="showcase-item" data-tech="Node">
+                    <div class="tech-icon">🟢</div>
+                    <h3>Node.js Expert</h3>
+                    <p>Backend Powerful</p>
+                    <div class="glowing-orb"></div>
+                </div>
+            </div>
+            <div class="preview-description">
+                <h3 id="preview-title">React Mastery</h3>
+                <p id="preview-text">Composants ultramodernes et performants</p>
+                <button class="btn-main btn-orange showcaseBtn">Explorer le projet</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS INTERACTIVE SECTION -->
+    <section id="skills-interactive" class="section-view">
+        <div class="hero-badge reveal">🎯 Mes Compétences</div>
+        <h2 class="section-title reveal">SKILLS <span>INTERACTIVE</span></h2>
+        <div class="skills-container reveal">
+            <div class="skill-card draggable" draggable="true" data-skill="Frontend">
+                <div class="skill-header">
+                    <span class="skill-icon">🎨</span>
+                    <span class="skill-name">Frontend</span>
+                </div>
+                <div class="skill-details">
+                    <span>HTML • CSS • JS • React • Vue</span>
+                    <div class="skill-level">95%</div>
+                </div>
+            </div>
+            <div class="skill-card draggable" draggable="true" data-skill="Backend">
+                <div class="skill-header">
+                    <span class="skill-icon">⚙️</span>
+                    <span class="skill-name">Backend</span>
+                </div>
+                <div class="skill-details">
+                    <span>Node • Python • C++ • Databases</span>
+                    <div class="skill-level">90%</div>
+                </div>
+            </div>
+            <div class="skill-card draggable" draggable="true" data-skill="Design">
+                <div class="skill-header">
+                    <span class="skill-icon">🖌️</span>
+                    <span class="skill-name">Design</span>
+                </div>
+                <div class="skill-details">
+                    <span>UX/UI • Figma • Prototyping</span>
+                    <div class="skill-level">88%</div>
+                </div>
+            </div>
+            <div class="skill-card draggable" draggable="true" data-skill="Performance">
+                <div class="skill-header">
+                    <span class="skill-icon">⚡</span>
+                    <span class="skill-name">Performance</span>
+                </div>
+                <div class="skill-details">
+                    <span>SEO • Optimization • Analytics</span>
+                    <div class="skill-level">92%</div>
+                </div>
+            </div>
+        </div>
+        <p class="skills-hint">💡 Glisse les compétences!</p>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="section-view">
+        <div class="hero-badge reveal">💬 Retours</div>
+        <h2 class="section-title reveal">FEEDBACK <span>VISITEURS</span></h2>
+        <div class="testimonials-container reveal">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">👨</div>
+                    <div class="testimonial-info">
+                        <h4>Jean Dupont</h4>
+                        <p class="testimonial-role">CEO Tech Startup</p>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="testimonial-text">"JC a transformé notre vision en réalité. Un professionnel incroyable!"</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">👩</div>
+                    <div class="testimonial-info">
+                        <h4>Marie Sophie</h4>
+                        <p class="testimonial-role">Designer UX</p>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="testimonial-text">"Excellence, créativité, et une communication claire. Bravo!"</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-avatar">🧑</div>
+                    <div class="testimonial-info">
+                        <h4>Alex Martin</h4>
+                        <p class="testimonial-role">Product Manager</p>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <p class="testimonial-text">"Le meilleur développeur full-stack que j'ai rencontré. Recommandé!"</p>
+            </div>
+        </div>
+        <div class="feedback-form reveal">
+            <h3 data-i18n="feedbackTitle">💌 Laisse ton avis!</h3>
+            <form id="feedbackForm" class="feedback-inputs">
+                <input type="text" data-i18n-placeholder="namePlaceholder" placeholder="Ton nom..." required>
+                <textarea data-i18n-placeholder="messagePlaceholder" placeholder="Ton retour..." required rows="3"></textarea>
+                <button type="submit" class="btn-main btn-orange" data-i18n="submitBtn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button id="closeModal" class="close-modal" aria-label="Fermer la fenêtre">✕</button>
+            <h3 id="modalTitle">Titre projet</h3>
+            <p id="modalTech">Technologies : HTML, CSS, JS</p>
+            <p id="modalDescription">Description détaillée du projet.</p>
+            <div id="modalImages" class="modal-images"></div>
+        </div>
+    </div>
+
+    <section id="project-detail" class="section dark-bg">
+        <div class="container">
+            <button class="btn btn-secondary" id="back-to-projects">← Retour aux projets</button>
+            <h2 class="section-title" id="project-detail-title">Projet</h2>
+            <p id="project-detail-description">Sélectionnez un projet pour voir toutes les photos et vidéos.</p>
+            <div class="project-gallery" id="project-gallery"></div>
+        </div>
+    </section>
+
+    <!-- Bouton flottant du chatbot -->
+    <button class="chatbot-fab" id="chatbotFab" aria-label="Ouvrir l'assistant" title="Assistant JC">🤖</button>
+
+    <section id="contact" class="section-view">
+        <div class="hero-badge reveal">Get in Touch</div>
+        <h2 class="section-title reveal">DÉMARRER UN <span>PROJET</span></h2>
+        <div class="chatbot-widget" id="chatbotWidget" role="complementary" aria-label="Support chat" hidden>
+            <button class="chatbot-close" id="chatbotClose" aria-label="Fermer l'assistant">✕</button>
+            <div class="chatbot-header">🤖 Assistant JC</div>
+            <div class="chatbot-messages">
+                <div class="chat-message bot">Salut! 👋 Je suis JC, comment je peux t'aider?</div>
+                <div class="chat-suggestions">
+                    <button class="chat-suggestion-btn" onclick="document.getElementById('chatInput').value='Quels sont tes services?'; document.getElementById('sendChat').click();">Services</button>
+                    <button class="chat-suggestion-btn" onclick="document.getElementById('chatInput').value='Parle-moi de toi'; document.getElementById('sendChat').click();">À propos</button>
+                    <button class="chat-suggestion-btn" onclick="document.getElementById('chatInput').value='Comment te contacter?'; document.getElementById('sendChat').click();">Contact</button>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatInput" placeholder="Tape ton message... 💬" aria-label="Message" />
+                <button id="sendChat" aria-label="Envoyer">🚀</button>
+            </div>
+        </div>
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg class="icon-24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg>
+                    <div>
+                        <h4>EMAIL</h4>
+                        <p><a href="mailto:cedicjohan20@gmail.com">cedicjohan20@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378l-.36.214-3.741-.982.998 3.645-.235.374a9.861 9.861 0 001.51 5.694c.5.765 1.07 1.456 1.709 2.039 2.32 2.134 5.41 2.934 8.323 2.04 3.6-.975 6.359-4.282 6.359-8.088 0-2.096-.584-4.068-1.604-5.753-.56-.957-1.663-2.521-3.544-3.355-2.126-1.058-4.314-1.282-5.922-.727z"/></svg>
+                    <div>
+                        <h4>WHATSAPP</h4>
+                        <p><a href="https://wa.me/237650477433">+237 650 47 74 33</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-socials">
+                <h4>SUIVEZ LE LAB</h4>
+                <div class="social-grid">
+                    <a href="https://www.youtube.com/channel/UCeNPt3r3Zhjk6oEMxwgs6iQ" target="_blank" rel="noopener noreferrer" class="social-box"><svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>YouTube</span></a>
+                    <a href="https://www.tiktok.com/@jc.dev" target="_blank" rel="noopener noreferrer" class="social-box"><svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-5.92-2.32c1.94 1.23 4.57.86 6.61-.87V9.4a6.85 6.85 0 0 0-1-.08c-5.87 0-6.36 4.62-6.52 7.57.02 1.8.44 3.53 1.39 5.12 1.23 2.01 3.6 3.31 6.14 3.34 2.09-.02 3.84-.88 4.82-2.65.65-1.12 1.25-2.84 1.3-4.54.07-3.21.06-6.42.07-9.63.27.16 1.64 1.09 2.95 1.27v-3.32a5.7 5.7 0 0 1-2.97-1.27z"/></svg><span>TikTok</span></a>
+                    <a href="https://www.facebook.com/share/18FRETN5s2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-box"><svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg><span>Facebook</span></a>
+                    <a href="https://www.instagram.com/jc__developpement_web?igsh=MThrc3VlMzFkZ3k1bg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-box"><svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm4.441 15.892c-1.094 1.479-2.894 2.469-4.941 2.469-3.316 0-6.016-2.701-6.016-6.016s2.7-6.016 6.016-6.016c2.047 0 3.847.99 4.941 2.469v.849H16v-4.37a5.316 5.316 0 00-5.316-5.316c-2.939 0-5.317 2.378-5.317 5.316v.528H3.816c.064-2.266 1.043-4.346 2.665-5.801C7.826 2.236 9.747 1.45 12 1.45c4.419 0 8 3.582 8 8 0 2.253-.785 4.174-2.407 5.729-1.459 1.454-3.54 2.433-5.802 2.497v-4.527h.65z"/></svg><span>Instagram</span></a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-box"><svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span>GitHub</span></a>
+                    <a href="https://codepen.io/" target="_blank" rel="noopener noreferrer" class="social-box"><svg class="icon-24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.996 4.604c.285 0 .515.123.685.37l.996 1.451.996-1.451c.156-.235.4-.37.685-.37.373 0 .67.299.67.67 0 .157-.055.311-.157.435l-.758 1.061 1.006 1.349c.104.14.156.295.156.465 0 .373-.27.67-.67.67-.273 0-.518-.123-.689-.37l-1.006-1.47-1.006 1.47c-.167.247-.416.37-.689.37-.4 0-.67-.297-.67-.67 0-.17.052-.325.156-.465l1.006-1.349-.758-1.061c-.101-.124-.157-.278-.157-.435 0-.371.297-.67.67-.67zm3.495 6.536l-3.503 2.401-3.503-2.401v5.197c0 .37.297.67.67.67h5.665c.373 0 .67-.3.67-.67v-5.197z"/></svg><span>CodePen</span></a>
+                </div>
+            </div>
+            <div class="contact-map reveal">
+                <h4>Localisation</h4>
+                <iframe title="Carte de localisation" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15890.998189297645!2d2.293918739188419!3d48.85883745476014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66ef6633b14af%3A0x42c8d5e6dbf3a3e1!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1690000000000" loading="lazy"></iframe>
+            </div>
+            <div class="contact-actions">
+                <a href="#" id="downloadPdf" class="btn-main">Télécharger le PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="fixed-footer">
+        &copy; 2026 JC - ALL RIGHTS RESERVED
+    </div>
+
+    <script src="JOHAN.js" defer></script>
+</body>
+</html>
